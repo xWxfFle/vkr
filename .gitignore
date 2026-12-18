@@ -14,3 +14,12 @@ __pycache__/
 venv/
 node_modules/
 docs/results/gen/
+AGENTS.md
+CLAUDE.md
+.codex/
+.agents/
+.claude/
+.cursor/
+.cursorrules
+.github/copilot-instructions.md
+/assets/render_measurement_diagrams.py
